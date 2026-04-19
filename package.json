@@ -9,9 +9,21 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@capacitor-community/keep-awake": "^8.0.1",
+    "@capacitor-firebase/authentication": "^8.2.0",
+    "@capacitor-firebase/firestore": "^8.2.0",
+    "@capacitor-firebase/storage": "^8.2.0",
+    "@capacitor/cli": "^8.3.1",
+    "@capacitor/core": "^8.3.1",
+    "@mui/icons-material": "^9.0.0",
+    "@mui/joy": "^5.0.0-beta.52",
+    "@mui/material": "^9.0.0",
+    "firebase": "^12.12.0",
     "next": "16.2.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-router-dom": "^7.14.1",
+    "stripe": "^22.0.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -20,7 +32,6 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.4",
-    "tailwindcss": "^4",
     "typescript": "^5"
   }
 }
